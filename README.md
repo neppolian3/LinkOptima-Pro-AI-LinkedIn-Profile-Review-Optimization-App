@@ -1,0 +1,2 @@
+# LinkOptima-Pro-AI-LinkedIn-Profile-Review-Optimization-App
+LinkOptima Pro review and improve their LinkedIn profile. Users can either paste their LinkedIn profile URL or upload their LinkedIn profile as a PDF. The AI should analyze the profile and give practical suggestions to improve professional branding, headline, about section, experience, skills, keywords, achievements, and overall profile strength.
